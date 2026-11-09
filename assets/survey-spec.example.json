@@ -1,0 +1,31 @@
+{
+  "title": "workbuddy 浏览器自动化测试问卷",
+  "intro": "这是一份用于验证浏览器自动化链路的测试问卷，请勿对外发布。",
+  "questions": [
+    {
+      "type": "single",
+      "title": "你觉得这次浏览器自动化操作顺畅吗？",
+      "required": true,
+      "options": [
+        "很顺畅，一次就成功",
+        "有点卡顿，需要调整"
+      ]
+    },
+    {
+      "type": "multiple",
+      "title": "你希望下次在哪些环节提速？",
+      "required": false,
+      "options": [
+        "打开与登录",
+        "填写题干",
+        "批量写选项",
+        "预览校验"
+      ]
+    },
+    {
+      "type": "text",
+      "title": "还有其他想说的吗？",
+      "required": false
+    }
+  ]
+}

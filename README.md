@@ -49,4 +49,4 @@ node scripts/make_bulk_text.mjs assets/survey-spec.example.json
 
 ## 状态
 
-私有存档仓库，未添加开源许可。若日后要公开，请先通读 `references/playbook.md`，确认其中不含具体账号、组织 ID 或问卷 `sid`。
+本项目原创代码采用 [MIT](LICENSE)。操作手册中的账号、组织 ID 和问卷 `sid` 均使用占位写法；使用时请填入你自己有权限操作的页面信息。
